@@ -1,1 +1,1 @@
-![](images/logo_bigstar.svg)
+![Star logo](images/logo_bigstar.svg)
