@@ -1,0 +1,1 @@
+![](images/logo_bigstar.svg)
